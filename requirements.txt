@@ -1,0 +1,12 @@
+torch>=2.6
+transformers>=4.48
+pandas>=2.2
+numpy>=1.26
+networkx>=3.2
+scikit-learn>=1.5
+tqdm>=4.66
+psutil>=5.9
+nltk>=3.9
+spacy>=3.8
+sentence-transformers>=3.3
+wandb>=0.18
